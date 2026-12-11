@@ -2,16 +2,16 @@
 <text x="24" y="38" font-size="17" font-weight="700" fill="#e6edf3">Contribution Skyline<tspan font-size="12" font-weight="400" fill="#8b949e" dx="10">last 12 months &#183; every bar is one day</tspan></text>
 <text x="876" y="30" text-anchor="end" font-size="13" font-weight="700" fill="#fb923c" letter-spacing="1.5">LEVEL 23</text>
 <rect x="686" y="37" width="190" height="7" rx="3.5" fill="#21262d"/>
-<rect x="686" y="37" width="20.2" height="7" rx="3.5" fill="#fb923c"/>
-<text x="876" y="60" text-anchor="end" font-size="11" fill="#8b949e">534 / 576 XP to next level</text>
+<rect x="686" y="37" width="52.6" height="7" rx="3.5" fill="#fb923c"/>
+<text x="876" y="60" text-anchor="end" font-size="11" fill="#8b949e">542 / 576 XP to next level</text>
 <rect x="24.0" y="74" width="204.0" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
-<text x="42.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">534</text>
+<text x="42.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">542</text>
 <text x="42.0" y="140" font-size="12" fill="#8b949e">Total contributions</text>
 <rect x="240.0" y="74" width="204.0" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
-<text x="258.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">79<tspan font-size="13" font-weight="400" fill="#8b949e" dx="6">of 369</tspan></text>
+<text x="258.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">80<tspan font-size="13" font-weight="400" fill="#8b949e" dx="6">of 370</tspan></text>
 <text x="258.0" y="140" font-size="12" fill="#8b949e">Active days</text>
 <rect x="456.0" y="74" width="204.0" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
-<text x="474.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">2<tspan font-size="13" font-weight="400" fill="#8b949e" dx="6">days</tspan></text>
+<text x="474.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">1<tspan font-size="13" font-weight="400" fill="#8b949e" dx="6">days</tspan></text>
 <text x="474.0" y="140" font-size="12" fill="#8b949e">Current streak</text>
 <rect x="672.0" y="74" width="204.0" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
 <text x="690.0" y="116" font-size="32" font-weight="700" fill="#e6edf3">12<tspan font-size="13" font-weight="400" fill="#8b949e" dx="6">days</tspan></text>
@@ -86,6 +86,7 @@
 <g class="b" style="animation-delay:644ms"><rect x="731" y="320.5" width="11" height="16.5" fill="#2888b2"/><polygon points="742,337 747,332 747,315.5 742,320.5" fill="#1c5e7c"/><polygon points="731,320.5 742,320.5 747,315.5 736,315.5" fill="#38bdf8"/></g>
 <g class="b" style="animation-delay:658ms"><rect x="746" y="309.7" width="11" height="27.3" fill="#5c64b2"/><polygon points="757,337 762,332 762,304.7 757,309.7" fill="#40467c"/><polygon points="746,309.7 757,309.7 762,304.7 751,304.7" fill="#818cf8"/></g>
 <g class="b" style="animation-delay:672ms"><rect x="761" y="309.7" width="11" height="27.3" fill="#5c64b2"/><polygon points="772,337 777,332 777,304.7 772,309.7" fill="#40467c"/><polygon points="761,309.7 772,309.7 777,304.7 766,304.7" fill="#818cf8"/></g>
+<g class="b" style="animation-delay:728ms"><rect x="821" y="309.7" width="11" height="27.3" fill="#5c64b2"/><polygon points="832,337 837,332 837,304.7 832,309.7" fill="#40467c"/><polygon points="821,309.7 832,309.7 837,304.7 826,304.7" fill="#818cf8"/></g>
 <g class="b" style="animation-delay:168ms"><rect x="216" y="342.0" width="11" height="10.0" fill="#2888b2"/><polygon points="227,352 232,347 232,337.0 227,342.0" fill="#1c5e7c"/><polygon points="216,342.0 227,342.0 232,337.0 221,337.0" fill="#38bdf8"/></g>
 <g class="b" style="animation-delay:434ms"><rect x="501" y="318.0" width="11" height="34.0" fill="#8a5fb5"/><polygon points="512,352 517,347 517,313.0 512,318.0" fill="#60427e"/><polygon points="501,318.0 512,318.0 517,313.0 506,313.0" fill="#c084fc"/></g>
 <g class="b" style="animation-delay:448ms"><rect x="516" y="318.0" width="11" height="34.0" fill="#8a5fb5"/><polygon points="527,352 532,347 532,313.0 527,318.0" fill="#60427e"/><polygon points="516,318.0 527,318.0 532,313.0 521,313.0" fill="#c084fc"/></g>
@@ -116,7 +117,7 @@
 <text x="681" y="388" font-size="10" fill="#8b949e">Oct</text>
 <text x="741" y="388" font-size="10" fill="#8b949e">Nov</text>
 <text x="816" y="388" font-size="10" fill="#8b949e">Dec</text>
-<text x="24" y="417" font-size="10" fill="#6e7681">Updated 10 Dec 2026 UTC &#183; built by GitHub Actions</text>
+<text x="24" y="417" font-size="10" fill="#6e7681">Updated 11 Dec 2026 UTC &#183; built by GitHub Actions</text>
 <text x="734" y="418" font-size="10" fill="#8b949e">Less</text>
 <rect x="764" y="408" width="12" height="12" rx="2.5" fill="#1e293b"/>
 <rect x="779" y="408" width="12" height="12" rx="2.5" fill="#38bdf8"/>
